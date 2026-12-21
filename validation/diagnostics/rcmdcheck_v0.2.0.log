@@ -24,7 +24,7 @@ Removed empty directory 'ThermoPheno/tests/testthat/_snaps'
 * building 'ThermoPheno_0.2.0.tar.gz'
 
 ── R CMD check ─────────────────────────────────────────────────────────────────
-* using log directory 'C:/Users/p101727/AppData/Local/Temp/claude/e3cfb2b313b9d24b/249254b0-0b69-4e94-abe6-b7dd13e45347/scratchpad/check/ThermoPheno.Rcheck'
+* using log directory '<temp>/check/ThermoPheno.Rcheck'
 * using R version 4.5.2 (2025-10-31 ucrt)
 * using platform: x86_64-w64-mingw32
 * R was compiled by
@@ -105,7 +105,7 @@ Non-standard files/directories found at top level:
 
 Status: 2 NOTEs
 See
-  'C:/Users/p101727/AppData/Local/Temp/claude/e3cfb2b313b9d24b/249254b0-0b69-4e94-abe6-b7dd13e45347/scratchpad/check/ThermoPheno.Rcheck/00check.log'
+  '<temp>/check/ThermoPheno.Rcheck/00check.log'
 for details.
 
 ERRORS: 0 WARNINGS: 0 NOTES: 2 
